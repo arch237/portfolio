@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulting Services | Lamngwa Precious Nfor</title>
+    <meta name="description" content="Professional consulting services by Lamngwa Precious Nfor. Technical strategy, project planning, digital transformation, and technology advisory.">
+    <meta name="keywords" content="consulting, technical consulting, digital strategy, project planning, technology advisory, digital transformation">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icons/1765205734055.ico">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN with custom config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#fef3c7',
+                            100: '#fde68a',
+                            200: '#fcd34d',
+                            300: '#fbbf24',
+                            400: '#f59e0b',
+                            500: '#d97706',
+                            600: '#b45309',
+                            700: '#92400e',
+                            800: '#78350f',
+                            900: '#451a03',
+                        },
+                        dark: {
+                            50: '#f8f9fa',
+                            100: '#e9ecef',
+                            200: '#dee2e6',
+                            300: '#ced4da',
+                            400: '#adb5bd',
+                            500: '#6c757d',
+                            600: '#495057',
+                            700: '#343a40',
+                            800: '#212529',
+                            900: '#1d2144',
+                        },
+                        yellow: {
+                            50: '#fefce8',
+                            100: '#fef9c3',
+                            200: '#fef08a',
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                            700: '#a16207',
+                            800: '#854d0e',
+                            900: '#713f12',
+                        },
+                        orange: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            200: '#fed7aa',
+                            300: '#fdba74',
+                            400: '#fb923c',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                            800: '#9a3412',
+                            900: '#7c2d12',
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        raleway: ['Raleway', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'slide-up': 'slide-up 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'slide-left': 'slide-left 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'slide-right': 'slide-right 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'scale-in': 'scale-in 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'fade-in-up': 'fade-in-up 0.8s ease-out forwards',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <style>
+        /* Custom Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes slide-up {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slide-left {
+            from { transform: translateX(-50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes slide-right {
+            from { transform: translateX(50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes scale-in {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Custom Classes */
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .dark .glass-effect-dark {
+            background: rgba(30, 33, 68, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-10px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .bg-gradient-orange {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+        }
+    </style>
+</head>
+<body class="font-poppins bg-gradient-to-br from-yellow-50 via-orange-50 to-white dark:from-dark-900 dark:via-orange-900/10 dark:to-dark-800 min-h-screen overflow-x-hidden">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-40 bg-white/80 dark:bg-dark-800/80 backdrop-blur-md border-b border-gray-200/50 dark:border-gray-700/50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="index.html" class="text-2xl md:text-3xl font-raleway font-bold relative group">
+                    <span class="text-dark-800 dark:text-white">Lamngwa<span class="text-gradient">Precious</span></span>
+                    <span class="absolute -bottom-1 left-0 w-0 h-1 bg-yellow-500 group-hover:w-full transition-all duration-300"></span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-home mr-2"></i>Home
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-yellow-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="about.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-user mr-2"></i>About
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-yellow-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="projects.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-briefcase mr-2"></i>Projects
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-yellow-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="contact.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-envelope mr-2"></i>Contact
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-yellow-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="ml-4 p-2 rounded-lg bg-gray-100 dark:bg-dark-700 hover:bg-yellow-500 hover:text-white dark:hover:bg-yellow-600 transition-all duration-300">
+                        <i class="fas fa-sun text-yellow-500"></i>
+                        <i class="fas fa-moon text-gray-700 dark:text-gray-300 hidden"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden absolute top-full left-0 w-full bg-white dark:bg-dark-800 shadow-xl border-b border-gray-200 dark:border-gray-700 hidden transform transition-all duration-300 opacity-0 translate-y-2">
+            <div class="flex flex-col p-4 space-y-2">
+                <a href="index.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-home mr-3"></i>Home
+                </a>
+                <a href="about.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-user mr-3"></i>About
+                </a>
+                <a href="projects.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-briefcase mr-3"></i>Projects
+                </a>
+                <a href="contact.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-yellow-500 dark:hover:text-yellow-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-envelope mr-3"></i>Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Hero -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-24 relative overflow-hidden bg-gradient-to-br from-yellow-50 to-orange-100 dark:from-yellow-900/20 dark:to-orange-900/10">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-yellow-500/10 rounded-full blur-3xl animate-pulse-slow"></div>
+            <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-orange-500/10 rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-2xl mb-6">
+                        <i class="fas fa-lightbulb text-white text-3xl"></i>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Consulting <span class="text-gradient">Services</span>
+                    </h1>
+                </div>
+                
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                    <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl mb-8 leading-relaxed">
+                        Strategic guidance and expert advice to help you navigate the complex world of technology and digital transformation. I provide insights that drive innovation and growth for your business.
+                    </p>
+                </div>
+                
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.6s;">
+                    <a href="#contact" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-yellow-500 to-orange-500 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                        <i class="fas fa-handshake mr-3"></i>
+                        Schedule a Consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="py-20 md:py-32 relative">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left Column - Consulting Services -->
+                <div class="lg:col-span-2">
+                    <div class="animate-slide-left opacity-0">
+                        <h2 class="text-3xl md:text-4xl font-raleway font-bold text-dark-800 dark:text-white mb-8">
+                            Consulting <span class="text-gradient">Services</span>
+                        </h2>
+                        
+                        <div class="space-y-6">
+                            <!-- Technical Strategy -->
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl hover-lift transition-all duration-300">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-chess-knight text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Technical Strategy & Architecture</h3>
+                                        <p class="text-gray-600 dark:text-gray-400 mb-3">
+                                            Develop comprehensive technology roadmaps and architectural plans that align with your business objectives and future growth.
+                                        </p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 rounded-full text-sm">Technology Roadmapping</span>
+                                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 rounded-full text-sm">System Architecture</span>
+                                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 rounded-full text-sm">Digital Transformation</span>
+                                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 rounded-full text-sm">Technology Assessment</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Project Planning -->
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl hover-lift transition-all duration-300">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-project-diagram text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Project Planning & Management</h3>
+                                        <p class="text-gray-600 dark:text-gray-400 mb-3">
+                                            Expert guidance on project scoping, resource allocation, timeline planning, and risk management to ensure successful project delivery.
+                                        </p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 rounded-full text-sm">Project Scoping</span>
+                                            <span class="px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 rounded-full text-sm">Resource Planning</span>
+                                            <span class="px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 rounded-full text-sm">Timeline Development</span>
+                                            <span class="px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 rounded-full text-sm">Risk Assessment</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Team Training -->
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl hover-lift transition-all duration-300">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-orange-500 to-red-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-users text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Team Training & Development</h3>
+                                        <p class="text-gray-600 dark:text-gray-400 mb-3">
+                                            Build your team's capabilities through customized training programs, workshops, and knowledge transfer sessions on modern technologies.
+                                        </p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 rounded-full text-sm">Technical Workshops</span>
+                                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 rounded-full text-sm">Skill Development</span>
+                                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 rounded-full text-sm">Best Practices</span>
+                                            <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 rounded-full text-sm">Process Optimization</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Performance Optimization -->
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl hover-lift transition-all duration-300">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-red-500 to-pink-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-tachometer-alt text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Performance Optimization</h3>
+                                        <p class="text-gray-600 dark:text-gray-400 mb-3">
+                                            Analyze and optimize your existing systems, processes, and workflows to improve efficiency, reduce costs, and enhance performance.
+                                        </p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 rounded-full text-sm">System Analysis</span>
+                                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 rounded-full text-sm">Performance Audits</span>
+                                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 rounded-full text-sm">Cost Optimization</span>
+                                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 rounded-full text-sm">Process Improvement</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Expertise & Approach -->
+                <div class="animate-slide-right opacity-0">
+                    <div class="glass-effect dark:glass-effect-dark p-8 rounded-3xl sticky top-24">
+                        <h3 class="text-2xl font-bold text-dark-800 dark:text-white mb-6">Areas of Expertise</h3>
+                        
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-code text-white text-lg"></i>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-dark-800 dark:text-white">Web Development</span>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Modern frameworks & technologies</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-paint-brush text-white text-lg"></i>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-dark-800 dark:text-white">UI/UX Design</span>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">User-centered design principles</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-database text-white text-lg"></i>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-dark-800 dark:text-white">Technical Architecture</span>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">System design & scalability</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-chart-line text-white text-lg"></i>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-dark-800 dark:text-white">Digital Strategy</span>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Business & technology alignment</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-cloud text-white text-lg"></i>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-dark-800 dark:text-white">Cloud Solutions</span>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">AWS, Azure, GCP strategies</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Consulting Approach -->
+                        <div class="mt-8 pt-6 border-t border-gray-200 dark:border-gray-700">
+                            <h4 class="font-bold text-lg text-dark-800 dark:text-white mb-4">Consulting Approach</h4>
+                            <ol class="space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="w-8 h-8 bg-gradient-to-br from-yellow-500 to-orange-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">1</span>
+                                    <div>
+                                        <h5 class="font-semibold text-dark-800 dark:text-white">Discovery & Assessment</h5>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400">Understanding your challenges and objectives</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-8 h-8 bg-gradient-to-br from-yellow-500 to-orange-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">2</span>
+                                    <div>
+                                        <h5 class="font-semibold text-dark-800 dark:text-white">Strategy Development</h5>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400">Creating tailored solutions and roadmaps</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-8 h-8 bg-gradient-to-br from-yellow-500 to-orange-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">3</span>
+                                    <div>
+                                        <h5 class="font-semibold text-dark-800 dark:text-white">Implementation Guidance</h5>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400">Supporting execution and deployment</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-8 h-8 bg-gradient-to-br from-yellow-500 to-orange-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">4</span>
+                                    <div>
+                                        <h5 class="font-semibold text-dark-800 dark:text-white">Evaluation & Optimization</h5>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400">Measuring results and refining strategies</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-8 h-8 bg-gradient-to-br from-yellow-500 to-orange-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">5</span>
+                                    <div>
+                                        <h5 class="font-semibold text-dark-800 dark:text-white">Ongoing Support</h5>
+                                        <p class="text-sm text-gray-600 dark:text-gray-400">Continuous improvement and adaptation</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                        
+                        <!-- Engagement Models -->
+                        <div class="mt-8 pt-6 border-t border-gray-200 dark:border-gray-700">
+                            <h4 class="font-bold text-lg text-dark-800 dark:text-white mb-4">Engagement Models</h4>
+                            <div class="grid grid-cols-1 gap-3">
+                                <div class="p-3 bg-yellow-50 dark:bg-yellow-900/20 rounded-lg">
+                                    <h5 class="font-semibold text-yellow-700 dark:text-yellow-300">Project-Based Consulting</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Fixed-scope engagements with clear deliverables</p>
+                                </div>
+                                <div class="p-3 bg-orange-50 dark:bg-orange-900/20 rounded-lg">
+                                    <h5 class="font-semibold text-orange-700 dark:text-orange-300">Retainer Agreements</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Ong advisory and support</p>
+                                </div>
+                                <div class="p-3 bg-amber-50 dark:bg-amber-900/20 rounded-lg">
+                                    <h5 class="font-semibold text-amber-700 dark:text-amber-300">Hourly Consulting</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Flexible support as needed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consulting Experience -->
+    <section class="py-20 md:py-32 bg-gradient-to-b from-transparent via-yellow-500/5 to-transparent">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="animate-slide-up opacity-0">
+                    <h2 class="text-3xl md:text-4xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Consulting <span class="text-gradient">Experience</span>
+                    </h2>
+                </div>
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.3s;">
+                    <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                        Leveraging 3+ years of hands-on experience to provide practical, actionable advice that drives results.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Experience 1 -->
+                <div class="animate-scale-in opacity-0" style="animation-delay: 0.4s;">
+                    <div class="glass-effect dark:glass-effect-dark rounded-2xl overflow-hidden hover-lift">
+                        <div class="h-48 bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center">
+                            <i class="fas fa-chart-bar text-white text-5xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Startup Technology Strategy</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">
+                                Helped early-stage startups develop scalable technology architectures and choose the right tech stack for growth.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 rounded-full text-sm">Tech Stack Selection</span>
+                                <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 rounded-full text-sm">Scalability Planning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience 2 -->
+                <div class="animate-scale-in opacity-0" style="animation-delay: 0.5s;">
+                    <div class="glass-effect dark:glass-effect-dark rounded-2xl overflow-hidden hover-lift">
+                        <div class="h-48 bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center">
+                            <i class="fas fa-sync-alt text-white text-5xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Digital Transformation</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">
+                                Guided traditional businesses through digital transformation processes to improve efficiency and customer experience.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 rounded-full text-sm">Process Automation</span>
+                                <span class="px-3 py-1 bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 rounded-full text-sm">Digital Workflows</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience 3 -->
+                <div class="animate-scale-in opacity-0" style="animation-delay: 0.6s;">
+                    <div class="glass-effect dark:glass-effect-dark rounded-2xl overflow-hidden hover-lift">
+                        <div class="h-48 bg-gradient-to-br from-red-400 to-pink-500 flex items-center justify-center">
+                            <i class="fas fa-rocket text-white text-5xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Team Development</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4">
+                                Conducted technical training programs and workshops to upskill development teams on modern technologies.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 rounded-full text-sm">Technical Training</span>
+                                <span class="px-3 py-1 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 rounded-full text-sm">Team Upskilling</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Client Testimonials -->
+                <div class="animate-slide-left opacity-0" style="animation-delay: 0.7s;">
+                    <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl">
+                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-4">Client Feedback</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="w-12 h-12 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-quote-left text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-600 dark:text-gray-400 italic">
+                                        "The strategic guidance helped us choose the right technology stack that saved us months of development time."
+                                    </p>
+                                    <p class="text-sm text-yellow-600 dark:text-yellow-400 mt-2">- Startup Founder</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Success Metrics -->
+                <div class="animate-slide-right opacity-0" style="animation-delay: 0.8s;">
+                    <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl">
+                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-4">Impact Metrics</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-yellow-600 dark:text-yellow-400 mb-1">40%</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Cost Reduction</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-orange-600 dark:text-orange-400 mb-1">60%</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Efficiency Gain</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-red-600 dark:text-red-400 mb-1">25+</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Projects Guided</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-pink-600 dark:text-pink-400 mb-1">100%</div>
+                                <div class="text-sm text-gray-600 dark:text-gray-400">Client Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="contact" class="py-20 md:py-32 relative bg-gradient-to-br from-yellow-500/10 via-transparent to-orange-500/10">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center animate-scale-in opacity-0">
+                <div class="glass-effect dark:glass-effect-dark p-8 md:p-12 rounded-3xl shadow-2xl">
+                    <h2 class="text-3xl md:text-4xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Ready for Expert <span class="text-gradient">Guidance?</span>
+                    </h2>
+                    
+                    <p class="text-gray-600 dark:text-gray-400 text-lg mb-8">
+                        Let's discuss how strategic consulting can help you overcome challenges and achieve your technology goals.
+                    </p>
+                    
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <a href="contact.html" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-yellow-500 to-orange-500 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                            <i class="fas fa-calendar-check mr-3"></i>
+                            Schedule Consultation
+                        </a>
+                        
+                        <a href="contact.html" class="inline-flex items-center px-8 py-4 bg-white dark:bg-dark-700 text-dark-800 dark:text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                            <i class="fas fa-file-alt mr-3"></i>
+                            Request Proposal
+                        </a>
+                    </div>
+                    
+                    <div class="mt-8 pt-6 border-t border-gray-200 dark:border-gray-700">
+                        <p class="text-sm text-gray-500 dark:text-gray-400">
+                            <i class="fas fa-clock text-yellow-500 mr-2"></i>
+                            Initial consultation (30 minutes) is always free
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-800 dark:bg-dark-900 text-white pt-16 pb-8 relative overflow-hidden">
+        <!-- Background pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute -top-20 -right-20 w-60 h-60 bg-yellow-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-20 -left-20 w-60 h-60 bg-orange-500/10 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <a href="index.html" class="text-3xl font-raleway font-bold mb-6 inline-block">
+                        <span class="text-white">Lamngwa<span class="text-gradient">Precious</span></span>
+                    </a>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Providing strategic guidance and expert advice to help businesses navigate technology challenges and achieve digital transformation success.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-yellow-500 mr-3 rounded-full"></span>
+                        Quick Links
+                    </h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-gray-400 hover:text-yellow-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Home
+                        </a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-yellow-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            About
+                        </a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-yellow-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Projects
+                        </a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-yellow-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Contact
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-orange-500 mr-3 rounded-full"></span>
+                        Services
+                    </h4>
+                    <ul class="space-y-4">
+                        <li><a href="web-development.html" class="text-gray-400 hover:text-orange-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Web Development
+                        </a></li>
+                        <li><a href="ui-ux-design.html" class="text-gray-400 hover:text-orange-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            UI/UX Design
+                        </a></li>
+                        <li><a href="graphics-design.html" class="text-gray-400 hover:text-orange-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Graphics Design
+                        </a></li>
+                        <li><a href="consulting.html" class="text-gray-400 hover:text-orange-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Consulting
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-amber-500 mr-3 rounded-full"></span>
+                        Stay Updated
+                    </h4>
+                    <p class="text-gray-400 mb-6">
+                        Subscribe for consulting insights and technology trends.
+                    </p>
+                    <form id="newsletterForm" class="flex bg-dark-700 rounded-xl overflow-hidden">
+                        <input type="email" placeholder="Your Email" required
+                               class="flex-grow px-4 py-3 bg-transparent border-0 focus:outline-none text-white">
+                        <button type="submit" class="px-6 py-3 bg-yellow-500 hover:bg-yellow-600 transition-colors duration-300">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="pt-8 border-t border-gray-700/50 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-6 md:mb-0 text-center md:text-left">
+                    &copy; <span id="currentYear"></span> Lamngwa Precious Nfor. All Rights Reserved.
+                </p>
+                
+                <div class="flex space-x-4">
+                    <a href="https://github.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-yellow-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-orange-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://medium.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-green-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-medium"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-blue-400 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-yellow-500 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 opacity-0 hover-lift z-40">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                    mobileMenu.classList.toggle('opacity-0');
+                    mobileMenu.classList.toggle('translate-y-2');
+                    mobileMenuBtn.innerHTML = mobileMenu.classList.contains('hidden') 
+                        ? '<i class="fas fa-bars text-xl"></i>' 
+                        : '<i class="fas fa-times text-xl"></i>';
+                });
+            }
+
+            // Theme toggle
+            const themeToggle = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            
+            // Check saved theme
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            if (savedTheme === 'dark') {
+                html.classList.add('dark');
+                themeToggle.innerHTML = '<i class="fas fa-sun text-yellow-500"></i>';
+            }
+            
+            themeToggle.addEventListener('click', () => {
+                html.classList.toggle('dark');
+                if (html.classList.contains('dark')) {
+                    localStorage.setItem('theme', 'dark');
+                    themeToggle.innerHTML = '<i class="fas fa-sun text-yellow-500"></i>';
+                } else {
+                    localStorage.setItem('theme', 'light');
+                    themeToggle.innerHTML = '<i class="fas fa-moon text-gray-700"></i>';
+                }
+            });
+
+            // Back to top button
+            const backToTop = document.getElementById('backToTop');
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTop.classList.remove('opacity-0');
+                } else {
+                    backToTop.classList.add('opacity-0');
+                }
+            });
+            
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Newsletter form
+            const newsletterForm = document.getElementById('newsletterForm');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const emailInput = this.querySelector('input[type="email"]');
+                    alert('Thank you for subscribing to my consulting newsletter!');
+                    emailInput.value = '';
+                });
+            }
+
+            // Trigger animations
+            const animatedElements = document.querySelectorAll('[class*="animate-"]');
+            animatedElements.forEach(element => {
+                element.style.animationPlayState = 'running';
+            });
+
+            // Navbar scroll effect
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 10) {
+                    navbar.classList.add('shadow-lg');
+                } else {
+                    navbar.classList.remove('shadow-lg');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

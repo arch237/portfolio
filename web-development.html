@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Services | Lamngwa Precious Nfor</title>
+    <meta name="description" content="Professional web development services by Lamngwa Precious Nfor. Custom websites, web applications, and digital solutions.">
+    <meta name="keywords" content="web development, custom websites, web applications, frontend development, backend development">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icons/1765205734055.ico">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN with custom config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f4ff',
+                            100: '#e0e9ff',
+                            200: '#c9d6ff',
+                            300: '#a5b9fc',
+                            400: '#8196f8',
+                            500: '#4a6cf7',
+                            600: '#3a5ce5',
+                            700: '#2a4cd4',
+                            800: '#1a3cc3',
+                            900: '#0a2cb2',
+                        },
+                        dark: {
+                            50: '#f8f9fa',
+                            100: '#e9ecef',
+                            200: '#dee2e6',
+                            300: '#ced4da',
+                            400: '#adb5bd',
+                            500: '#6c757d',
+                            600: '#495057',
+                            700: '#343a40',
+                            800: '#212529',
+                            900: '#1d2144',
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        raleway: ['Raleway', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'slide-up': 'slide-up 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'slide-left': 'slide-left 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'slide-right': 'slide-right 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'scale-in': 'scale-in 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'fade-in-up': 'fade-in-up 0.8s ease-out forwards',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <style>
+        /* Custom Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes slide-up {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slide-left {
+            from { transform: translateX(-50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes slide-right {
+            from { transform: translateX(50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes scale-in {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Custom Classes */
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .dark .glass-effect-dark {
+            background: rgba(30, 33, 68, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-10px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #4a6cf7, #3a5ce5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-gradient-to-br from-gray-50 via-white to-blue-50 dark:from-dark-900 dark:via-dark-800 dark:to-blue-900/10 min-h-screen overflow-x-hidden">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-40 bg-white/80 dark:bg-dark-800/80 backdrop-blur-md border-b border-gray-200/50 dark:border-gray-700/50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="index.html" class="text-2xl md:text-3xl font-raleway font-bold relative group">
+                    <span class="text-dark-800 dark:text-white">Lamngwa<span class="text-gradient">Precious</span></span>
+                    <span class="absolute -bottom-1 left-0 w-0 h-1 bg-primary-500 group-hover:w-full transition-all duration-300"></span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-home mr-2"></i>Home
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="about.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-user mr-2"></i>About
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="projects.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-briefcase mr-2"></i>Projects
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="contact.html" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-envelope mr-2"></i>Contact
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="ml-4 p-2 rounded-lg bg-gray-100 dark:bg-dark-700 hover:bg-primary-500 hover:text-white dark:hover:bg-primary-600 transition-all duration-300">
+                        <i class="fas fa-sun text-yellow-500"></i>
+                        <i class="fas fa-moon text-gray-700 dark:text-gray-300 hidden"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden absolute top-full left-0 w-full bg-white dark:bg-dark-800 shadow-xl border-b border-gray-200 dark:border-gray-700 hidden transform transition-all duration-300 opacity-0 translate-y-2">
+            <div class="flex flex-col p-4 space-y-2">
+                <a href="index.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-home mr-3"></i>Home
+                </a>
+                <a href="about.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-user mr-3"></i>About
+                </a>
+                <a href="projects.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-briefcase mr-3"></i>Projects
+                </a>
+                <a href="contact.html" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-envelope mr-3"></i>Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Hero -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-24 relative overflow-hidden bg-gradient-to-br from-primary-50 to-blue-50 dark:from-primary-900/10 dark:to-dark-800">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-primary-500/10 rounded-full blur-3xl animate-pulse-slow"></div>
+            <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-primary-500 to-blue-500 rounded-2xl mb-6">
+                        <i class="fas fa-code text-white text-3xl"></i>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Web <span class="text-gradient">Development</span>
+                    </h1>
+                </div>
+                
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                    <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl mb-8 leading-relaxed">
+                        Transform your ideas into powerful, scalable, and high-performance web applications. I build digital solutions that drive growth and deliver exceptional user experiences.
+                    </p>
+                </div>
+                
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.6s;">
+                    <a href="#contact" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-primary-500 to-primary-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                        <i class="fas fa-rocket mr-3"></i>
+                        Start Your Project
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="py-20 md:py-32 relative">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left Column - What I Offer -->
+                <div class="lg:col-span-2">
+                    <div class="animate-slide-left opacity-0">
+                        <h2 class="text-3xl md:text-4xl font-raleway font-bold text-dark-800 dark:text-white mb-8">
+                            What I <span class="text-gradient">Offer</span>
+                        </h2>
+                        
+                        <div class="space-y-6">
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-primary-500 to-blue-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-desktop text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Custom Website Development</h3>
+                                        <p class="text-gray-600 dark:text-gray-400">
+                                            Bespoke websites tailored to your brand identity and business objectives. From concept to deployment, I ensure your website stands out.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-mobile-alt text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Responsive Web Applications</h3>
+                                        <p class="text-gray-600 dark:text-gray-400">
+                                            Build web applications that work seamlessly across all devices and screen sizes, providing optimal user experience everywhere.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-shopping-cart text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">E-commerce Solutions</h3>
+                                        <p class="text-gray-600 dark:text-gray-400">
+                                            Full-featured online stores with payment integration, inventory management, and secure customer experiences.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-tools text-white text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-2">Maintenance & Support</h3>
+                                        <p class="text-gray-600 dark:text-gray-400">
+                                            Ongoing maintenance, updates, and technical support to keep your website secure, fast, and up-to-date.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Technologies -->
+                <div class="animate-slide-right opacity-0">
+                    <div class="glass-effect dark:glass-effect-dark p-8 rounded-3xl sticky top-24">
+                        <h3 class="text-2xl font-bold text-dark-800 dark:text-white mb-6">Technologies I Use</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-[#F7DF1E] rounded-lg flex items-center justify-center">
+                                    <i class="fab fa-js text-dark-800 text-lg"></i>
+                                </div>
+                                <span class="font-medium text-dark-800 dark:text-white">JavaScript</span>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-[#61DAFB] rounded-lg flex items-center justify-center">
+                                    <i class="fab fa-react text-white text-lg"></i>
+                                </div>
+                                <span class="font-medium text-dark-800 dark:text-white">React.js</span>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-[#38B2AC] rounded-lg flex items-center justify-center">
+                                    <i class="fab fa-vuejs text-white text-lg"></i>
+                                </div>
+                                <span class="font-medium text-dark-800 dark:text-white">Vue.js</span>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-[#000000] rounded-lg flex items-center justify-center">
+                                    <i class="fab fa-node-js text-white text-lg"></i>
+                                </div>
+                                <span class="font-medium text-dark-800 dark:text-white">Node.js</span>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-[#563D7C] rounded-lg flex items-center justify-center">
+                                    <i class="fab fa-css3-alt text-white text-lg"></i>
+                                </div>
+                                <span class="font-medium text-dark-800 dark:text-white">CSS3</span>
+                            </div>
+                            
+                            <div class="flex items-center gap-3 p-3 bg-white/50 dark:bg-dark-700/50 rounded-xl">
+                                <div class="w-10 h-10 bg-[#E34F26] rounded-lg flex items-center justify-center">
+                                    <i class="fab fa-html5 text-white text-lg"></i>
+                                </div>
+                                <span class="font-medium text-dark-800 dark:text-white">HTML5</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-6 border-t border-gray-200 dark:border-gray-700">
+                            <h4 class="font-bold text-lg text-dark-800 dark:text-white mb-4">Development Process</h4>
+                            <ol class="space-y-3">
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 bg-primary-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">1</span>
+                                    <span class="text-gray-600 dark:text-gray-400">Planning & Requirement Analysis</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 bg-primary-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">2</span>
+                                    <span class="text-gray-600 dark:text-gray-400">Design & Prototyping</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 bg-primary-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">3</span>
+                                    <span class="text-gray-600 dark:text-gray-400">Development & Implementation</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 bg-primary-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">4</span>
+                                    <span class="text-gray-600 dark:text-gray-400">Testing & Quality Assurance</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 bg-primary-500 text-white rounded-full flex items-center justify-center text-sm flex-shrink-0">5</span>
+                                    <span class="text-gray-600 dark:text-gray-400">Deployment & Maintenance</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="contact" class="py-20 md:py-32 relative bg-gradient-to-br from-primary-500/10 via-transparent to-blue-500/10">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center animate-scale-in opacity-0">
+                <div class="glass-effect dark:glass-effect-dark p-8 md:p-12 rounded-3xl shadow-2xl">
+                    <h2 class="text-3xl md:text-4xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Ready to Build Your <span class="text-gradient">Website?</span>
+                    </h2>
+                    
+                    <p class="text-gray-600 dark:text-gray-400 text-lg mb-8">
+                        Let's discuss your project requirements and create a custom web solution that drives results.
+                    </p>
+                    
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <a href="contact.html" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-primary-500 to-primary-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                            <i class="fas fa-paper-plane mr-3"></i>Get Started
+                        </a>
+                        
+                        <a href="projects.html" class="inline-flex items-center px-8 py-4 bg-white dark:bg-dark-700 text-dark-800 dark:text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                            <i class="fas fa-eye mr-3"></i>View Portfolio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-800 dark:bg-dark-900 text-white pt-16 pb-8 relative overflow-hidden">
+        <!-- Background pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute -top-20 -right-20 w-60 h-60 bg-primary-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-20 -left-20 w-60 h-60 bg-blue-500/10 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <a href="index.html" class="text-3xl font-raleway font-bold mb-6 inline-block">
+                        <span class="text-white">Lamngwa<span class="text-gradient">Precious</span></span>
+                    </a>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Creating digital experiences with passion and precision. Transforming ideas into reality through code and design.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-primary-500 mr-3 rounded-full"></span>
+                        Quick Links
+                    </h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Home
+                        </a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            About
+                        </a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Projects
+                        </a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Contact
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-blue-500 mr-3 rounded-full"></span>
+                        Services
+                    </h4>
+                    <ul class="space-y-4">
+                        <li><a href="web-development.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Web Development
+                        </a></li>
+                        <li><a href="ui-ux-design.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            UI/UX Design
+                        </a></li>
+                        <li><a href="graphics-design.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Graphics Design
+                        </a></li>
+                        <li><a href="consulting.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Consulting
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-green-500 mr-3 rounded-full"></span>
+                        Stay Updated
+                    </h4>
+                    <p class="text-gray-400 mb-6">
+                        Subscribe to my newsletter for the latest updates and insights.
+                    </p>
+                    <form id="newsletterForm" class="flex bg-dark-700 rounded-xl overflow-hidden">
+                        <input type="email" placeholder="Your Email" required
+                               class="flex-grow px-4 py-3 bg-transparent border-0 focus:outline-none text-white">
+                        <button type="submit" class="px-6 py-3 bg-primary-500 hover:bg-primary-600 transition-colors duration-300">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="pt-8 border-t border-gray-700/50 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-6 md:mb-0 text-center md:text-left">
+                    &copy; <span id="currentYear"></span> Lamngwa Precious Nfor. All Rights Reserved.
+                </p>
+                
+                <div class="flex space-x-4">
+                    <a href="https://github.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-primary-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-blue-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://dribbble.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-pink-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-dribbble"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-blue-400 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-primary-500 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 opacity-0 hover-lift z-40">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                    mobileMenu.classList.toggle('opacity-0');
+                    mobileMenu.classList.toggle('translate-y-2');
+                    mobileMenuBtn.innerHTML = mobileMenu.classList.contains('hidden') 
+                        ? '<i class="fas fa-bars text-xl"></i>' 
+                        : '<i class="fas fa-times text-xl"></i>';
+                });
+            }
+
+            // Theme toggle
+            const themeToggle = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            
+            // Check saved theme
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            if (savedTheme === 'dark') {
+                html.classList.add('dark');
+                themeToggle.innerHTML = '<i class="fas fa-sun text-yellow-500"></i>';
+            }
+            
+            themeToggle.addEventListener('click', () => {
+                html.classList.toggle('dark');
+                if (html.classList.contains('dark')) {
+                    localStorage.setItem('theme', 'dark');
+                    themeToggle.innerHTML = '<i class="fas fa-sun text-yellow-500"></i>';
+                } else {
+                    localStorage.setItem('theme', 'light');
+                    themeToggle.innerHTML = '<i class="fas fa-moon text-gray-700"></i>';
+                }
+            });
+
+            // Back to top button
+            const backToTop = document.getElementById('backToTop');
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTop.classList.remove('opacity-0');
+                } else {
+                    backToTop.classList.add('opacity-0');
+                }
+            });
+            
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Newsletter form
+            const newsletterForm = document.getElementById('newsletterForm');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const emailInput = this.querySelector('input[type="email"]');
+                    alert('Thank you for subscribing to my newsletter!');
+                    emailInput.value = '';
+                });
+            }
+
+            // Trigger animations
+            const animatedElements = document.querySelectorAll('[class*="animate-"]');
+            animatedElements.forEach(element => {
+                element.style.animationPlayState = 'running';
+            });
+        });
+    </script>
+</body>
+</html>

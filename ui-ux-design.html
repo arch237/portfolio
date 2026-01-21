@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX Design Services | Lamngwa Precious Nfor</title>
+    <meta name="description" content="Professional UI/UX design services. Create intuitive, engaging user experiences and beautiful interfaces that convert.">
+    <meta name="keywords" content="UI design, UX design, user experience, user interface, design services">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icons/1765205734055.ico">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN with custom config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#4a6cf7',
+                            600: '#3a5ce5',
+                        },
+                        dark: {
+                            800: '#212529',
+                            900: '#1d2144',
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        raleway: ['Raleway', 'sans-serif'],
+                    },
+                    animation: {
+                        'slide-up': 'slide-up 0.8s ease-out forwards',
+                        'slide-left': 'slide-left 0.8s ease-out forwards',
+                        'slide-right': 'slide-right 0.8s ease-out forwards',
+                        'scale-in': 'scale-in 0.6s ease-out forwards',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        @keyframes slide-up { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        @keyframes slide-left { from { transform: translateX(-50px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        @keyframes slide-right { from { transform: translateX(50px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        @keyframes scale-in { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+        
+        .glass-effect { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
+        .dark .glass-effect-dark { background: rgba(30, 33, 68, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hover-lift { transition: transform 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-5px); }
+        .text-gradient { background: linear-gradient(135deg, #4a6cf7, #3a5ce5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="font-poppins bg-gradient-to-br from-gray-50 via-white to-purple-50 dark:from-dark-900 dark:via-dark-800 dark:to-purple-900/10 min-h-screen">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-40 bg-white/80 dark:bg-dark-800/80 backdrop-blur-md border-b border-gray-200/50 dark:border-gray-700/50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="text-2xl font-raleway font-bold">
+                    <span class="text-dark-800 dark:text-white">Lamngwa<span class="text-gradient">Precious</span></span>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="index.html" class="px-4 py-2 rounded-lg font-medium hover:text-primary-500 transition-colors">Home</a>
+                    <a href="about.html" class="px-4 py-2 rounded-lg font-medium hover:text-primary-500 transition-colors">About</a>
+                    <a href="projects.html" class="px-4 py-2 rounded-lg font-medium hover:text-primary-500 transition-colors">Projects</a>
+                    <a href="contact.html" class="px-4 py-2 rounded-lg font-medium hover:text-primary-500 transition-colors">Contact</a>
+                    <button id="themeToggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-dark-700">
+                        <i class="fas fa-sun text-yellow-500"></i>
+                        <i class="fas fa-moon text-gray-700 dark:text-gray-300 hidden"></i>
+                    </button>
+                </div>
+                
+                <button id="mobileMenuBtn" class="md:hidden p-2">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 md:pt-40 relative overflow-hidden bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-900/10 dark:to-dark-800">
+        <div class="container mx-auto px-4 text-center">
+            <div class="animate-slide-up opacity-0">
+                <div class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl mb-6">
+                    <i class="fas fa-paint-brush text-white text-3xl"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                    UI/UX <span class="text-gradient">Design</span>
+                </h1>
+                <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto mb-8">
+                    Creating beautiful, intuitive user interfaces and experiences that engage users and drive conversions.
+                </p>
+                <a href="#contact" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                    <i class="fas fa-palette mr-3"></i>
+                    Start Your Design Project
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="animate-slide-left opacity-0">
+                    <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl hover-lift">
+                        <div class="w-14 h-14 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-user-friends text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-3">User Research</h3>
+                        <p class="text-gray-600 dark:text-gray-400">
+                            Understanding your audience through interviews, surveys, and usability testing to create designs that truly resonate.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="animate-slide-up opacity-0">
+                    <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl hover-lift">
+                        <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-sitemap text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-3">Information Architecture</h3>
+                        <p class="text-gray-600 dark:text-gray-400">
+                            Organizing content and features in a way that makes sense to users, creating intuitive navigation structures.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="animate-slide-right opacity-0">
+                    <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl hover-lift">
+                        <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center mb-4">
+                            <i class="fas fa-magic text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-3">Visual Design</h3>
+                        <p class="text-gray-600 dark:text-gray-400">
+                            Creating beautiful, consistent visual interfaces that reflect your brand and delight your users.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-purple-500/10 via-transparent to-pink-500/10">
+        <div class="container mx-auto px-4 text-center">
+            <div class="animate-scale-in opacity-0">
+                <div class="glass-effect dark:glass-effect-dark p-8 md:p-12 rounded-3xl shadow-2xl max-w-3xl mx-auto">
+                    <h2 class="text-3xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Ready to Design Your <span class="text-gradient">Experience?</span>
+                    </h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg mb-8">
+                        Let's create user experiences that captivate and convert.
+                    </p>
+                    <a href="contact.html" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover-lift">
+                        <i class="fas fa-paper-plane mr-3"></i>Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-800 dark:bg-dark-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="index.html" class="text-2xl font-raleway font-bold mb-6 block">
+                        Lamngwa<span class="text-gradient">Precious</span>
+                    </a>
+                    <p class="text-gray-400">
+                        Creating digital experiences with passion and precision.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary-400 transition-colors">About</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary-400 transition-colors">Projects</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="web-development.html" class="text-gray-400 hover:text-blue-400 transition-colors">Web Development</a></li>
+                        <li><a href="ui-ux-design.html" class="text-gray-400 hover:text-blue-400 transition-colors">UI/UX Design</a></li>
+                        <li><a href="graphics-design.html" class="text-gray-400 hover:text-blue-400 transition-colors">Graphics Design</a></li>
+                        <li><a href="consulting.html" class="text-gray-400 hover:text-blue-400 transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-6">Contact</h4>
+                    <p class="text-gray-400">precious@lamngwa.dev</p>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-700 text-center">
+                <p class="text-gray-400">
+                    &copy; <span id="currentYear"></span> Lamngwa Precious Nfor. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Theme toggle
+            const themeToggle = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            
+            themeToggle.addEventListener('click', () => {
+                html.classList.toggle('dark');
+                if (html.classList.contains('dark')) {
+                    themeToggle.innerHTML = '<i class="fas fa-sun text-yellow-500"></i>';
+                } else {
+                    themeToggle.innerHTML = '<i class="fas fa-moon text-gray-700"></i>';
+                }
+            });
+
+            // Trigger animations
+            document.querySelectorAll('[class*="animate-"]').forEach(el => {
+                el.style.animationPlayState = 'running';
+            });
+        });
+    </script>
+</body>
+</html>

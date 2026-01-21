@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamngwa Precious Nfor | Software Developer & Graphics Designer</title>
+    <meta name="description" content="Portfolio of Lamngwa Precious Nfor - Software Developer and Graphics Designer with 3+ years experience">
+    <meta name="keywords" content="software developer, graphics designer, web development, UI/UX, Lamngwa Precious Nfor">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icons/1765205734055.ico">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN with custom config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f4ff',
+                            100: '#e0e9ff',
+                            200: '#c9d6ff',
+                            300: '#a5b9fc',
+                            400: '#8196f8',
+                            500: '#4a6cf7',
+                            600: '#3a5ce5',
+                            700: '#2a4cd4',
+                            800: '#1a3cc3',
+                            900: '#0a2cb2',
+                        },
+                        dark: {
+                            50: '#f8f9fa',
+                            100: '#e9ecef',
+                            200: '#dee2e6',
+                            300: '#ced4da',
+                            400: '#adb5bd',
+                            500: '#6c757d',
+                            600: '#495057',
+                            700: '#343a40',
+                            800: '#212529',
+                            900: '#1d2144',
+                        },
+                        blue: {
+                            50: '#eff6ff',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                        },
+                        purple: {
+                            50: '#faf5ff',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                        },
+                        green: {
+                            50: '#f0fdf4',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                        },
+                        yellow: {
+                            50: '#fefce8',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                        },
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        raleway: ['Raleway', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'slide-up': 'slide-up 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'slide-left': 'slide-left 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'slide-right': 'slide-right 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'scale-in': 'scale-in 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+                        'spin-slow': 'spin 8s linear infinite',
+                        'loading-bar': 'loading-bar 1.5s ease-in-out infinite',
+                        'orbit': 'orbit 20s linear infinite',
+                        'morph': 'morph 8s ease-in-out infinite',
+                        'fade-in-up': 'fade-in-up 0.8s ease-out forwards',
+                        'shimmer': 'shimmer 2s infinite',
+                    },
+                    boxShadow: {
+                        'glow': '0 0 20px rgba(74, 108, 247, 0.3)',
+                        'glow-lg': '0 0 30px rgba(74, 108, 247, 0.5)',
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234a6cf7' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")",
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <style>
+        /* Custom Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes slide-up {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slide-left {
+            from { transform: translateX(-50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes slide-right {
+            from { transform: translateX(50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes scale-in {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes loading-bar {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(400%); }
+        }
+
+        @keyframes orbit {
+            0% { transform: rotate(0deg) translateX(50px) rotate(0deg); }
+            100% { transform: rotate(360deg) translateX(50px) rotate(-360deg); }
+        }
+
+        @keyframes morph {
+            0% { border-radius: 60% 40% 30% 70%/60% 30% 70% 40%; }
+            50% { border-radius: 30% 60% 70% 40%/50% 60% 30% 60%; }
+            100% { border-radius: 60% 40% 30% 70%/60% 30% 70% 40%; }
+        }
+
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes shimmer {
+            0% { background-position: -1000px 0; }
+            100% { background-position: 1000px 0; }
+        }
+
+        @keyframes typewriter {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent; }
+            50% { border-color: #4a6cf7; }
+        }
+
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+
+        @keyframes ripple {
+            0% { transform: scale(0); opacity: 1; }
+            100% { transform: scale(4); opacity: 0; }
+        }
+
+        @keyframes particle-flow {
+            0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-500px) translateX(100px) rotate(360deg); opacity: 0; }
+        }
+
+        @keyframes float-particle {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(20px, -20px) rotate(90deg); }
+            50% { transform: translate(0, -40px) rotate(180deg); }
+            75% { transform: translate(-20px, -20px) rotate(270deg); }
+        }
+
+        /* Apply Animations */
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .animate-slide-up {
+            animation: slide-up 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .animate-slide-left {
+            animation: slide-left 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .animate-slide-right {
+            animation: slide-right 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .animate-scale-in {
+            animation: scale-in 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .animate-spin-slow {
+            animation: spin 8s linear infinite;
+        }
+
+        .animate-loading-bar {
+            animation: loading-bar 1.5s ease-in-out infinite;
+        }
+
+        .animate-orbit {
+            animation: orbit 20s linear infinite;
+        }
+
+        .animate-morph {
+            animation: morph 8s ease-in-out infinite;
+        }
+
+        .animate-fade-in-up {
+            animation: fade-in-up 0.8s ease-out forwards;
+        }
+
+        .animate-shimmer {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            background-size: 1000px 100%;
+            animation: shimmer 2s infinite;
+        }
+
+        .animate-typewriter {
+            overflow: hidden;
+            border-right: 2px solid;
+            white-space: nowrap;
+            animation: typewriter 3s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+
+        /* Custom Classes */
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .dark .glass-effect-dark {
+            background: rgba(30, 33, 68, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-10px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #4a6cf7, #3a5ce5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .float-particle {
+            animation: float-particle 20s infinite linear;
+        }
+
+        /* Skill Bar */
+        .skill-bar {
+            height: 10px;
+            background: rgba(74, 108, 247, 0.1);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #4a6cf7, #3a5ce5);
+            border-radius: 5px;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 1.5s cubic-bezier(0.65, 0, 0.35, 1);
+        }
+
+        /* Loading Animation */
+        .loading-dots {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .loading-dots span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #4a6cf7;
+            margin: 0 4px;
+            animation: bounce 1.4s infinite ease-in-out both;
+        }
+
+        .loading-dots span:nth-child(1) { animation-delay: -0.32s; }
+        .loading-dots span:nth-child(2) { animation-delay: -0.16s; }
+
+        /* Particle System */
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        /* Custom cursor */
+        .cursor-dot {
+            width: 8px;
+            height: 8px;
+            background: #4a6cf7;
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.2s ease;
+        }
+        
+        .cursor-ring {
+            width: 24px;
+            height: 24px;
+            border: 2px solid rgba(74, 108, 247, 0.5);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9998;
+            transition: all 0.3s ease;
+        }
+        
+        /* Scroll progress */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, #4a6cf7, #3a5ce5);
+            z-index: 9997;
+            transition: width 0.1s ease;
+        }
+
+        /* Ripple Effect */
+        .ripple-effect {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%);
+            animation: ripple 0.6s linear;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1e2144;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #4a6cf7, #3a5ce5);
+            border-radius: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #3a5ce5, #2a4cd4);
+        }
+
+        /* Line clamp for text truncation */
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-gradient-to-br from-gray-50 via-white to-blue-50 dark:from-dark-900 dark:via-dark-800 dark:to-blue-900/10 min-h-screen overflow-x-hidden">
+    
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 bg-dark-900 z-50 flex flex-col items-center justify-center transition-opacity duration-1000">
+        <div class="relative">
+            <!-- Animated Logo -->
+            <div class="w-24 h-24 relative mb-8">
+                <div class="absolute inset-0 animate-spin-slow">
+                    <div class="w-full h-full border-4 border-transparent border-t-primary-500 border-r-primary-400 rounded-full"></div>
+                </div>
+                <div class="absolute inset-0 animate-spin-slow" style="animation-direction: reverse; animation-duration: 4s;">
+                    <div class="w-full h-full border-4 border-transparent border-b-primary-600 border-l-primary-300 rounded-full"></div>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="text-3xl font-raleway font-bold text-gradient">LPN</div>
+                </div>
+            </div>
+            
+            <!-- Loading Text -->
+            <div class="text-center">
+                <div class="text-white text-lg mb-2">Loading Portfolio</div>
+                <div class="loading-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="mt-4 text-gray-400 text-sm">Crafting digital experiences...</div>
+            </div>
+            
+            <!-- Loading Bar -->
+            <div class="w-64 h-1 bg-gray-700 rounded-full overflow-hidden mt-8">
+                <div id="loading-bar" class="h-full bg-gradient-to-r from-primary-500 via-primary-400 to-primary-600 rounded-full animate-loading-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-40 bg-white/80 dark:bg-dark-800/80 backdrop-blur-md border-b border-gray-200/50 dark:border-gray-700/50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="index.html" class="text-2xl md:text-3xl font-raleway font-bold relative group">
+                    <span class="text-dark-800 dark:text-white">Lamngwa<span class="text-gradient">Precious</span></span>
+                    <span class="absolute -bottom-1 left-0 w-0 h-1 bg-primary-500 group-hover:w-full transition-all duration-300"></span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="#home" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-home mr-2"></i>Home
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="#about" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-user mr-2"></i>About
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="#skills" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-code mr-2"></i>Skills
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="#projects" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-briefcase mr-2"></i>Projects
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    <a href="#contact" class="nav-link px-4 py-2 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 relative group">
+                        <i class="fas fa-envelope mr-2"></i>Contact
+                        <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-primary-500 group-hover:w-4/5 group-hover:left-1/10 transition-all duration-300"></span>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="ml-4 p-2 rounded-lg bg-gray-100 dark:bg-dark-700 hover:bg-primary-500 hover:text-white dark:hover:bg-primary-600 transition-all duration-300 ripple relative overflow-hidden group">
+                        <i class="fas fa-sun text-yellow-500 group-hover:text-white transition-colors duration-300"></i>
+                        <i class="fas fa-moon text-gray-700 dark:text-gray-300 group-hover:text-white transition-all duration-300 hidden"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 ripple">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden absolute top-full left-0 w-full bg-white dark:bg-dark-800 shadow-xl border-b border-gray-200 dark:border-gray-700 hidden transform transition-all duration-300 opacity-0 translate-y-2">
+            <div class="flex flex-col p-4 space-y-2">
+                <a href="#home" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-home mr-3"></i>Home
+                </a>
+                <a href="#about" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-user mr-3"></i>About
+                </a>
+                <a href="#skills" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-code mr-3"></i>Skills
+                </a>
+                <a href="#projects" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-briefcase mr-3"></i>Projects
+                </a>
+                <a href="#contact" class="nav-link px-4 py-3 rounded-lg font-medium text-dark-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 flex items-center">
+                    <i class="fas fa-envelope mr-3"></i>Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-32 relative overflow-hidden">
+        <!-- Animated background elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-primary-500/10 rounded-full blur-3xl animate-pulse-slow"></div>
+            <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+            
+            <!-- Floating particles -->
+            <div class="float-particle absolute top-1/4 left-1/4 w-4 h-4 bg-primary-500/30 rounded-full"></div>
+            <div class="float-particle absolute top-1/3 right-1/3 w-3 h-3 bg-blue-500/30 rounded-full" style="animation-delay: 1s; animation-duration: 15s;"></div>
+            <div class="float-particle absolute bottom-1/4 right-1/4 w-2 h-2 bg-purple-500/30 rounded-full" style="animation-delay: 2s; animation-duration: 12s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
+                <!-- Hero Text -->
+                <div class="lg:w-1/2">
+                    <div class="animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                        <h3 class="text-primary-500 dark:text-primary-400 font-medium mb-4 text-lg md:text-xl flex items-center">
+                            <span class="w-8 h-1 bg-primary-500 mr-3 rounded-full"></span>
+                            Hello, I'm
+                        </h3>
+                    </div>
+                    
+                    <div class="animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-raleway font-bold text-dark-800 dark:text-white mb-4 leading-tight">
+                            <span class="text-gradient">Lamngwa Precious</span> Nfor
+                        </h1>
+                    </div>
+                    
+                    <div class="animate-slide-up opacity-0" style="animation-delay: 0.6s;">
+                        <h2 class="text-2xl md:text-3xl text-gray-600 dark:text-gray-300 font-medium mb-6">
+                            <span class="typewriter-text inline-block">Software Developer & Graphics Designer</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="animate-slide-up opacity-0" style="animation-delay: 0.8s;">
+                        <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl mb-8 leading-relaxed">
+                            Passionate developer and designer with 
+                            <span class="text-gradient font-semibold">3+ years</span> 
+                            of experience creating digital solutions that blend functionality with aesthetics. 
+                            I specialize in building responsive web applications and designing engaging user interfaces.
+                        </p>
+                    </div>
+                    
+                    <!-- Buttons -->
+                    <div class="animate-slide-up opacity-0 flex flex-wrap gap-4 mb-8" style="animation-delay: 1s;">
+                        <a href="#projects" class="group relative px-6 py-3 bg-gradient-to-r from-primary-500 to-primary-600 text-white font-medium rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 hover-lift overflow-hidden">
+                            <span class="relative z-10">View My Work</span>
+                            <div class="absolute inset-0 bg-gradient-to-r from-primary-600 to-primary-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <div class="absolute inset-0 animate-shimmer"></div>
+                        </a>
+                        
+                        <a href="#contact" class="group relative px-6 py-3 bg-gray-800 dark:bg-gray-700 text-white font-medium rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 hover-lift overflow-hidden">
+                            <span class="relative z-10">Contact Me</span>
+                            <div class="absolute inset-0 bg-gray-900 dark:bg-gray-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        </a>
+                        
+                        <a href="#" download class="group relative px-6 py-3 border-2 border-primary-500 text-primary-500 hover:text-white font-medium rounded-xl transition-all duration-300 hover-lift overflow-hidden">
+                            <span class="relative z-10">
+                                <i class="fas fa-download mr-2"></i>Download CV
+                            </span>
+                            <div class="absolute inset-0 bg-primary-500 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
+                        </a>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="animate-slide-up opacity-0 flex space-x-4" style="animation-delay: 1.2s;">
+                        <a href="https://github.com/Arch237" target="_blank" class="social-icon w-12 h-12 bg-white dark:bg-dark-700 rounded-xl flex items-center justify-center shadow-lg hover:shadow-2xl hover:bg-primary-500 hover:text-white transition-all duration-300 hover-lift group">
+                            <i class="fab fa-github text-xl group-hover:scale-110 transition-transform duration-300"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/lamngwa-precious-nfor" target="_blank" class="social-icon w-12 h-12 bg-white dark:bg-dark-700 rounded-xl flex items-center justify-center shadow-lg hover:shadow-2xl hover:bg-primary-500 hover:text-white transition-all duration-300 hover-lift group">
+                            <i class="fab fa-linkedin text-xl group-hover:scale-110 transition-transform duration-300"></i>
+                        </a>
+                        <a href="https://dribbble.com/lamngwa-precious-nfor" target="_blank" class="social-icon w-12 h-12 bg-white dark:bg-dark-700 rounded-xl flex items-center justify-center shadow-lg hover:shadow-2xl hover:bg-primary-500 hover:text-white transition-all duration-300 hover-lift group">
+                            <i class="fab fa-dribbble text-xl group-hover:scale-110 transition-transform duration-300"></i>
+                        </a>
+                        <a href="https://behance.net/lamngwapreciou" target="_blank" class="social-icon w-12 h-12 bg-white dark:bg-dark-700 rounded-xl flex items-center justify-center shadow-lg hover:shadow-2xl hover:bg-primary-500 hover:text-white transition-all duration-300 hover-lift group">
+                            <i class="fab fa-behance text-xl group-hover:scale-110 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="lg:w-1/2 relative">
+                    <div class="relative w-full max-w-md mx-auto">
+                        <!-- Orbiting elements -->
+                        <div class="absolute inset-0 animate-orbit">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 bg-primary-500/20 rounded-full"></div>
+                        </div>
+                        <div class="absolute inset-0 animate-orbit" style="animation-duration: 15s; animation-direction: reverse;">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-blue-500/20 rounded-full"></div>
+                        </div>
+                        
+                        <!-- Main image container -->
+                        <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl hover:shadow-glow-lg transition-all duration-500 animate-scale-in opacity-0" style="animation-delay: 1.4s;">
+                            <div class="relative">
+                                <img src="images/1765205734055.jpg" 
+                                     alt="Lamngwa Precious Nfor" 
+                                     class="w-full h-auto object-cover animate-morph">
+                                <div class="absolute inset-0 bg-gradient-to-t from-dark-900/50 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-500"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating elements -->
+                        <div class="absolute -top-6 -right-6 animate-float">
+                            <div class="bg-white dark:bg-dark-800 p-4 rounded-2xl shadow-2xl flex items-center gap-3 border border-primary-500/20">
+                                <div class="w-12 h-12 bg-primary-500/10 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-code text-primary-500 text-xl"></i>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-gradient">50+</div>
+                                    <div class="text-sm font-medium text-gray-600 dark:text-gray-400">Projects</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute -bottom-6 -left-6 animate-float" style="animation-delay: 1s;">
+                            <div class="bg-white dark:bg-dark-800 p-4 rounded-2xl shadow-2xl flex items-center gap-3 border border-blue-500/20">
+                                <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-users text-blue-500 text-xl"></i>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-blue-500">35+</div>
+                                    <div class="text-sm font-medium text-gray-600 dark:text-gray-400">Clients</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 md:py-32 relative">
+        <!-- Background pattern -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-5 dark:opacity-10"></div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-20">
+                <div class="inline-block animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                    <h2 class="text-4xl md:text-5xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        About <span class="text-gradient">Me</span>
+                    </h2>
+                </div>
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                    <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                        Get to know the person behind the code and designs
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+                <!-- Stats Section -->
+                <div class="lg:col-span-2">
+                    <div class="animate-slide-left opacity-0" style="animation-delay: 0.6s;">
+                        <h3 class="text-2xl md:text-3xl font-bold text-dark-800 dark:text-white mb-8">
+                            I create <span class="text-gradient">digital experiences</span> that matter
+                        </h3>
+                    </div>
+                    
+                    <div class="space-y-6 text-gray-600 dark:text-gray-400 text-lg animate-slide-left opacity-0" style="animation-delay: 0.8s;">
+                        <p>
+                            I'm a passionate <strong class="text-gradient font-semibold">Software Developer</strong> and <strong class="text-gradient font-semibold">Graphics Designer</strong> with over 3 years of professional experience. My journey in technology began with a fascination for how things work, which evolved into a career creating digital solutions.
+                        </p>
+                        <p>
+                            I specialize in frontend development with modern frameworks, UI/UX design, and creating responsive web applications that provide optimal user experiences. My design background gives me a unique perspective on development, ensuring that every project is not only functional but also visually appealing.
+                        </p>
+                        <p>
+                            When I'm not coding or designing, I enjoy exploring new technologies, contributing to open-source projects, and sharing knowledge with the developer community.
+                        </p>
+                    </div>
+                    
+                    <!-- Animated Stats -->
+                    <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8" id="statsContainer">
+                        <div class="stat-item text-center p-8 glass-effect dark:glass-effect-dark rounded-2xl shadow-xl hover-lift animate-scale-in opacity-0" style="animation-delay: 1s;">
+                            <div class="text-5xl md:text-6xl font-bold text-gradient mb-4" id="projectsCount">0</div>
+                            <div class="text-gray-700 dark:text-gray-300 font-medium text-lg">Projects Completed</div>
+                            <div class="mt-4 w-16 h-1 bg-gradient-to-r from-primary-500 to-transparent mx-auto rounded-full"></div>
+                        </div>
+                        
+                        <div class="stat-item text-center p-8 glass-effect dark:glass-effect-dark rounded-2xl shadow-xl hover-lift animate-scale-in opacity-0" style="animation-delay: 1.2s;">
+                            <div class="text-5xl md:text-6xl font-bold text-blue-500 mb-4" id="clientsCount">0</div>
+                            <div class="text-gray-700 dark:text-gray-300 font-medium text-lg">Happy Clients</div>
+                            <div class="mt-4 w-16 h-1 bg-gradient-to-r from-blue-500 to-transparent mx-auto rounded-full"></div>
+                        </div>
+                        
+                        <div class="stat-item text-center p-8 glass-effect dark:glass-effect-dark rounded-2xl shadow-xl hover-lift animate-scale-in opacity-0" style="animation-delay: 1.4s;">
+                            <div class="text-5xl md:text-6xl font-bold text-purple-500 mb-4" id="experienceCount">0</div>
+                            <div class="text-gray-700 dark:text-gray-300 font-medium text-lg">Years Experience</div>
+                            <div class="mt-4 w-16 h-1 bg-gradient-to-r from-purple-500 to-transparent mx-auto rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Personal Info -->
+                <div class="animate-slide-right opacity-0" style="animation-delay: 1s;">
+                    <div class="glass-effect dark:glass-effect-dark p-8 rounded-3xl shadow-2xl border border-gray-200/50 dark:border-gray-700/50">
+                        <h4 class="text-2xl font-bold text-dark-800 dark:text-white mb-8 flex items-center">
+                            <i class="fas fa-info-circle text-primary-500 mr-3"></i>
+                            Personal Information
+                        </h4>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center p-4 rounded-xl bg-gray-50 dark:bg-dark-700/50 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 group">
+                                <div class="w-10 h-10 bg-primary-500/10 rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-user text-primary-500"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 dark:text-gray-400">Name</div>
+                                    <div class="font-medium text-gray-800 dark:text-gray-200">Lamngwa Precious Nfor</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center p-4 rounded-xl bg-gray-50 dark:bg-dark-700/50 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 group">
+                                <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-envelope text-blue-500"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 dark:text-gray-400">Email</div>
+                                    <div class="font-medium text-gray-800 dark:text-gray-200">precious@lamngwa.dev</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center p-4 rounded-xl bg-gray-50 dark:bg-dark-700/50 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 group">
+                                <div class="w-10 h-10 bg-green-500/10 rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-map-marker-alt text-green-500"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 dark:text-gray-400">Location</div>
+                                    <div class="font-medium text-gray-800 dark:text-gray-200">Cameroon</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center p-4 rounded-xl bg-gray-50 dark:bg-dark-700/50 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 group">
+                                <div class="w-10 h-10 bg-purple-500/10 rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-clock text-purple-500"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 dark:text-gray-400">Availability</div>
+                                    <div class="font-medium text-gray-800 dark:text-gray-200">Open to Opportunities</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center p-4 rounded-xl bg-gray-50 dark:bg-dark-700/50 hover:bg-gray-100 dark:hover:bg-dark-700 transition-all duration-300 group">
+                                <div class="w-10 h-10 bg-yellow-500/10 rounded-lg flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-briefcase text-yellow-500"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 dark:text-gray-400">Freelance</div>
+                                    <div class="font-medium text-green-500">Available</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 md:py-32 bg-gradient-to-b from-white to-gray-50 dark:from-dark-800 dark:to-dark-900 relative">
+        <!-- Animated background -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary-500 to-transparent animate-pulse"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-20">
+                <div class="inline-block animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                    <h2 class="text-4xl md:text-5xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        My <span class="text-gradient">Skills</span>
+                    </h2>
+                </div>
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                    <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                        Technologies and tools I work with to bring ideas to life
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Development Skills -->
+                <div class="animate-slide-left opacity-0" style="animation-delay: 0.6s;">
+                    <div class="glass-effect dark:glass-effect-dark p-8 rounded-3xl shadow-2xl h-full">
+                        <div class="flex items-center mb-8">
+                            <div class="w-12 h-12 bg-primary-500/10 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-code text-primary-500 text-xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-dark-800 dark:text-white">Development</h3>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <!-- HTML/CSS -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">HTML/CSS</span>
+                                    <span class="text-primary-500 font-bold" data-percent="95">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- JavaScript -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">JavaScript</span>
+                                    <span class="text-primary-500 font-bold" data-percent="90">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- React -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">React</span>
+                                    <span class="text-primary-500 font-bold" data-percent="85">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Node.js -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">Node.js</span>
+                                    <span class="text-primary-500 font-bold" data-percent="80">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Python -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">Python</span>
+                                    <span class="text-primary-500 font-bold" data-percent="75">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design Skills -->
+                <div class="animate-slide-right opacity-0" style="animation-delay: 0.8s;">
+                    <div class="glass-effect dark:glass-effect-dark p-8 rounded-3xl shadow-2xl h-full">
+                        <div class="flex items-center mb-8">
+                            <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-paint-brush text-purple-500 text-xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-dark-800 dark:text-white">Design</h3>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <!-- UI/UX Design -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">UI/UX Design</span>
+                                    <span class="text-purple-500 font-bold" data-percent="90">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Adobe Photoshop -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">Adobe Photoshop</span>
+                                    <span class="text-purple-500 font-bold" data-percent="88">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="88"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Adobe Illustrator -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">Adobe Illustrator</span>
+                                    <span class="text-purple-500 font-bold" data-percent="85">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Figma -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">Figma</span>
+                                    <span class="text-purple-500 font-bold" data-percent="92">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="92"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Responsive Design -->
+                            <div class="skill-container">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium text-gray-800 dark:text-gray-200">Responsive Design</span>
+                                    <span class="text-purple-500 font-bold" data-percent="95">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Additional Skills -->
+            <div class="mt-12 animate-fade-in-up opacity-0" style="animation-delay: 1s;">
+                <div class="glass-effect dark:glass-effect-dark p-8 rounded-3xl shadow-2xl">
+                    <h3 class="text-2xl font-bold text-dark-800 dark:text-white mb-8 text-center">Additional Tools & Technologies</h3>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <div class="px-6 py-3 bg-white dark:bg-dark-700 rounded-xl shadow-lg flex items-center gap-2 hover-lift group">
+                            <i class="fab fa-git-alt text-orange-500 group-hover:scale-110 transition-transform duration-300"></i>
+                            <span class="font-medium text-gray-800 dark:text-gray-200">Git</span>
+                        </div>
+                        <div class="px-6 py-3 bg-white dark:bg-dark-700 rounded-xl shadow-lg flex items-center gap-2 hover-lift group">
+                            <i class="fas fa-database text-green-500 group-hover:scale-110 transition-transform duration-300"></i>
+                            <span class="font-medium text-gray-800 dark:text-gray-200">MongoDB</span>
+                        </div>
+                        <div class="px-6 py-3 bg-white dark:bg-dark-700 rounded-xl shadow-lg flex items-center gap-2 hover-lift group">
+                            <i class="fas fa-database text-blue-500 group-hover:scale-110 transition-transform duration-300"></i>
+                            <span class="font-medium text-gray-800 dark:text-gray-200">MySQL</span>
+                        </div>
+                        <div class="px-6 py-3 bg-white dark:bg-dark-700 rounded-xl shadow-lg flex items-center gap-2 hover-lift group">
+                            <i class="fab fa-figma text-purple-500 group-hover:scale-110 transition-transform duration-300"></i>
+                            <span class="font-medium text-gray-800 dark:text-gray-200">Figma</span>
+                        </div>
+                        <div class="px-6 py-3 bg-white dark:bg-dark-700 rounded-xl shadow-lg flex items-center gap-2 hover-lift group">
+                            <i class="fas fa-server text-yellow-500 group-hover:scale-110 transition-transform duration-300"></i>
+                            <span class="font-medium text-gray-800 dark:text-gray-200">AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 md:py-32 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-primary-500/5 to-transparent"></div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-20">
+                <div class="inline-block animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                    <h2 class="text-4xl md:text-5xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Featured <span class="text-gradient">Projects</span>
+                    </h2>
+                </div>
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                    <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                        Some of my recent work that showcases my skills and creativity
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16" id="projectsGrid">
+                <!-- Projects will be loaded dynamically -->
+            </div>
+            
+            <!-- View All Button -->
+            <div class="text-center animate-fade-in-up opacity-0" style="animation-delay: 1s;">
+                <a href="projects.html" class="group relative inline-flex items-center px-8 py-4 bg-gradient-to-r from-primary-500 to-primary-600 text-white font-medium rounded-2xl shadow-2xl hover:shadow-glow transition-all duration-300 hover-lift overflow-hidden">
+                    <span class="relative z-10">View All Projects</span>
+                    <i class="fas fa-arrow-right ml-3 relative z-10 group-hover:translate-x-2 transition-transform duration-300"></i>
+                    <div class="absolute inset-0 bg-gradient-to-r from-primary-600 to-primary-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 animate-shimmer"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-32 relative">
+        <div class="absolute inset-0 bg-grid-pattern opacity-10 dark:opacity-20"></div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-20">
+                <div class="inline-block animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+                    <h2 class="text-4xl md:text-5xl font-raleway font-bold text-dark-800 dark:text-white mb-6">
+                        Get In <span class="text-gradient">Touch</span>
+                    </h2>
+                </div>
+                <div class="animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+                    <p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                        Let's work together on your next project
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <!-- Email -->
+                    <div class="animate-slide-left opacity-0" style="animation-delay: 0.6s;">
+                        <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl shadow-xl hover-lift group">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 bg-primary-500/10 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-envelope text-primary-500 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-xl text-dark-800 dark:text-white mb-2">Email</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 mb-3">precious@lamngwa.dev</p>
+                                    <a href="mailto:precious@lamngwa.dev" class="inline-flex items-center text-primary-500 hover:text-primary-600 font-medium group">
+                                        <span>Send Message</span>
+                                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Phone -->
+                    <div class="animate-slide-left opacity-0" style="animation-delay: 0.8s;">
+                        <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl shadow-xl hover-lift group">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-phone text-blue-500 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-xl text-dark-800 dark:text-white mb-2">Phone</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 mb-3">+237 XXX XXX XXX</p>
+                                    <a href="tel:+237XXXXXXXXX" class="inline-flex items-center text-blue-500 hover:text-blue-600 font-medium group">
+                                        <span>Call Now</span>
+                                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Location -->
+                    <div class="animate-slide-left opacity-0" style="animation-delay: 1s;">
+                        <div class="glass-effect dark:glass-effect-dark p-6 rounded-2xl shadow-xl hover-lift group">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 bg-green-500/10 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-map-marker-alt text-green-500 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-xl text-dark-800 dark:text-white mb-2">Location</h4>
+                                    <p class="text-gray-600 dark:text-gray-400 mb-3">Cameroon</p>
+                                    <a href="https://maps.google.com" target="_blank" class="inline-flex items-center text-green-500 hover:text-green-600 font-medium group">
+                                        <span>View on Map</span>
+                                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="animate-slide-right opacity-0" style="animation-delay: 0.6s;">
+                    <div class="glass-effect dark:glass-effect-dark p-8 rounded-3xl shadow-2xl">
+                        <h3 class="text-2xl font-bold text-dark-800 dark:text-white mb-8">Send me a message</h3>
+                        
+                        <form id="contactForm">
+                            <div class="space-y-6">
+                                <div>
+                                    <input type="text" id="name" name="name" placeholder="Your Name" required
+                                           class="w-full px-4 py-3 bg-white/50 dark:bg-dark-700/50 border border-gray-300/50 dark:border-gray-600/50 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300">
+                                </div>
+                                
+                                <div>
+                                    <input type="email" id="email" name="email" placeholder="Your Email" required
+                                           class="w-full px-4 py-3 bg-white/50 dark:bg-dark-700/50 border border-gray-300/50 dark:border-gray-600/50 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300">
+                                </div>
+                                
+                                <div>
+                                    <input type="text" id="subject" name="subject" placeholder="Subject" required
+                                           class="w-full px-4 py-3 bg-white/50 dark:bg-dark-700/50 border border-gray-300/50 dark:border-gray-600/50 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300">
+                                </div>
+                                
+                                <div>
+                                    <textarea id="message" name="message" rows="5" placeholder="Your Message" required
+                                              class="w-full px-4 py-3 bg-white/50 dark:bg-dark-700/50 border border-gray-300/50 dark:border-gray-600/50 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300 resize-none"></textarea>
+                                </div>
+                                
+                                <button type="submit" class="w-full px-6 py-3 bg-gradient-to-r from-primary-500 to-primary-600 text-white font-medium rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 hover-lift group relative overflow-hidden">
+                                    <span class="relative z-10">
+                                        <i class="fas fa-paper-plane mr-2"></i>Send Message
+                                    </span>
+                                    <div class="absolute inset-0 bg-gradient-to-r from-primary-600 to-primary-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                                    <div class="absolute inset-0 animate-shimmer"></div>
+                                </button>
+                                
+                                <div id="formMessage" class="hidden p-4 rounded-xl"></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-800 dark:bg-dark-900 text-white pt-16 pb-8 relative overflow-hidden">
+        <!-- Background pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute -top-20 -right-20 w-60 h-60 bg-primary-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-20 -left-20 w-60 h-60 bg-blue-500/10 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="animate-fade-in-up opacity-0" style="animation-delay: 0.2s;">
+                    <a href="index.html" class="text-3xl font-raleway font-bold mb-6 inline-block">
+                        <span class="text-white">Lamngwa<span class="text-gradient">Precious</span></span>
+                    </a>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Creating digital experiences with passion and precision. Transforming ideas into reality through code and design.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="animate-fade-in-up opacity-0" style="animation-delay: 0.4s;">
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-primary-500 mr-3 rounded-full"></span>
+                        Quick Links
+                    </h4>
+                    <ul class="space-y-4">
+                        <li><a href="#home" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Home
+                        </a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            About
+                        </a></li>
+                        <li><a href="#skills" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Skills
+                        </a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Projects
+                        </a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Contact
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div class="animate-fade-in-up opacity-0" style="animation-delay: 0.6s;">
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-blue-500 mr-3 rounded-full"></span>
+                        Services
+                    </h4>
+                    <ul class="space-y-4">
+                        <li><a href="web-development.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Web Development
+                        </a></li>
+                        <li><a href="ui-ux-design.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            UI/UX Design
+                        </a></li>
+                        <li><a href="graphics-design.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Graphics Design
+                        </a></li>
+                        <li><a href="consulting.html" class="text-gray-400 hover:text-blue-400 transition-all duration-300 hover:pl-2 flex items-center">
+                            <i class="fas fa-chevron-right text-xs mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            Consulting
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div class="animate-fade-in-up opacity-0" style="animation-delay: 0.8s;">
+                    <h4 class="font-bold text-xl mb-8 flex items-center">
+                        <span class="w-6 h-1 bg-green-500 mr-3 rounded-full"></span>
+                        Stay Updated
+                    </h4>
+                    <p class="text-gray-400 mb-6">
+                        Subscribe to my newsletter for the latest updates and insights.
+                    </p>
+                    <form id="newsletterForm" class="flex bg-dark-700 rounded-xl overflow-hidden">
+                        <input type="email" placeholder="Your Email" required
+                               class="flex-grow px-4 py-3 bg-transparent border-0 focus:outline-none text-white">
+                        <button type="submit" class="px-6 py-3 bg-primary-500 hover:bg-primary-600 transition-colors duration-300">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="pt-8 border-t border-gray-700/50 flex flex-col md:flex-row justify-between items-center animate-fade-in-up opacity-0" style="animation-delay: 1s;">
+                <p class="text-gray-400 mb-6 md:mb-0 text-center md:text-left">
+                    &copy; <span id="currentYear"></span> Lamngwa Precious Nfor. All Rights Reserved.
+                </p>
+                
+                <div class="flex space-x-4">
+                    <a href="https://github.com/Arch237" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-primary-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift group">
+                        <i class="fab fa-github group-hover:scale-110 transition-transform duration-300"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/lamngwa-precious-nfor-54429b33a" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-blue-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift group">
+                        <i class="fab fa-linkedin group-hover:scale-110 transition-transform duration-300"></i>
+                    </a>
+                    <a href="https://dribbble.com/lamngwa-precious-nfor" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-pink-500 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift group">
+                        <i class="fab fa-dribbble group-hover:scale-110 transition-transform duration-300"></i>
+                    </a>
+                    <a href="https://behance.net/lamngwapreciou" target="_blank" class="w-10 h-10 bg-dark-700 hover:bg-blue-400 rounded-lg flex items-center justify-center transition-all duration-300 hover-lift group">
+                        <i class="fab fa-behance group-hover:scale-110 transition-transform duration-300"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-primary-500 text-white rounded-full shadow-2xl hover:shadow-glow transition-all duration-300 opacity-0 hover-lift z-40">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        // Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year in footer
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // Initialize Particles.js
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS('particles-js', {
+                    particles: {
+                        number: { value: 80, density: { enable: true, value_area: 800 } },
+                        color: { value: "#4a6cf7" },
+                        shape: { type: "circle" },
+                        opacity: { value: 0.5, random: true },
+                        size: { value: 3, random: true },
+                        line_linked: {
+                            enable: true,
+                            distance: 150,
+                            color: "#4a6cf7",
+                            opacity: 0.2,
+                            width: 1
+                        },
+                        move: {
+                            enable: true,
+                            speed: 2,
+                            direction: "none",
+                            random: true,
+                            straight: false,
+                            out_mode: "out",
+                            bounce: false
+                        }
+                    },
+                    interactivity: {
+                        detect_on: "canvas",
+                        events: {
+                            onhover: { enable: true, mode: "repulse" },
+                            onclick: { enable: true, mode: "push" }
+                        }
+                    },
+                    retina_detect: true
+                });
+            }
+
+            // Preloader
+            const preloader = document.getElementById('preloader');
+            const loadingBar = document.getElementById('loading-bar');
+            
+            // Simulate loading progress
+            let progress = 0;
+            const loadingInterval = setInterval(() => {
+                progress += Math.random() * 15;
+                if (progress > 100) progress = 100;
+                loadingBar.style.width = progress + '%';
+                
+                if (progress >= 100) {
+                    clearInterval(loadingInterval);
+                    setTimeout(() => {
+                        preloader.style.opacity = '0';
+                        preloader.style.pointerEvents = 'none';
+                        setTimeout(() => {
+                            preloader.style.display = 'none';
+                            // Trigger animations after preloader
+                            triggerAnimations();
+                        }, 1000);
+                    }, 500);
+                }
+            }, 100);
+
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                    mobileMenu.classList.toggle('opacity-0');
+                    mobileMenu.classList.toggle('translate-y-2');
+                    mobileMenuBtn.innerHTML = mobileMenu.classList.contains('hidden') 
+                        ? '<i class="fas fa-bars text-xl"></i>' 
+                        : '<i class="fas fa-times text-xl"></i>';
+                });
+                
+                // Close mobile menu when clicking a link
+                document.querySelectorAll('#mobileMenu a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden', 'opacity-0', 'translate-y-2');
+                        mobileMenuBtn.innerHTML = '<i class="fas fa-bars text-xl"></i>';
+                    });
+                });
+            }
+
+            // Theme toggle with persistence
+            const themeToggle = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            
+            // Check for saved theme preference
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            
+            // Set initial theme
+            if (savedTheme === 'light' || (!savedTheme && !prefersDark)) {
+                html.classList.remove('dark');
+                themeToggle.innerHTML = '<i class="fas fa-moon text-gray-700"></i>';
+            } else {
+                html.classList.add('dark');
+                themeToggle.innerHTML = '<i class="fas fa-sun text-yellow-500"></i>';
+            }
+            
+            themeToggle.addEventListener('click', () => {
+                html.classList.toggle('dark');
+                
+                if (html.classList.contains('dark')) {
+                    localStorage.setItem('theme', 'dark');
+                    themeToggle.innerHTML = '<i class="fas fa-sun text-yellow-500"></i>';
+                } else {
+                    localStorage.setItem('theme', 'light');
+                    themeToggle.innerHTML = '<i class="fas fa-moon text-gray-700"></i>';
+                }
+                
+                // Trigger theme change animation
+                document.body.style.transition = 'background-color 0.5s ease';
+            });
+
+            // Custom cursor
+            const cursorDot = document.querySelector('.cursor-dot');
+            const cursorRing = document.querySelector('.cursor-ring');
+            
+            if (cursorDot && cursorRing) {
+                document.addEventListener('mousemove', (e) => {
+                    cursorDot.style.left = e.clientX + 'px';
+                    cursorDot.style.top = e.clientY + 'px';
+                    
+                    setTimeout(() => {
+                        cursorRing.style.left = e.clientX + 'px';
+                        cursorRing.style.top = e.clientY + 'px';
+                    }, 100);
+                });
+                
+                // Add hover effects
+                document.querySelectorAll('a, button, .hover-lift').forEach(element => {
+                    element.addEventListener('mouseenter', () => {
+                        cursorDot.style.transform = 'scale(1.5)';
+                        cursorRing.style.transform = 'scale(1.5)';
+                        cursorRing.style.borderColor = '#4a6cf7';
+                    });
+                    
+                    element.addEventListener('mouseleave', () => {
+                        cursorDot.style.transform = 'scale(1)';
+                        cursorRing.style.transform = 'scale(1)';
+                        cursorRing.style.borderColor = 'rgba(74, 108, 247, 0.5)';
+                    });
+                });
+            }
+
+            // Scroll progress
+            const scrollProgress = document.querySelector('.scroll-progress');
+            
+            if (scrollProgress) {
+                window.addEventListener('scroll', () => {
+                    const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                    const scrolled = (window.pageYOffset / windowHeight) * 100;
+                    scrollProgress.style.width = scrolled + '%';
+                });
+            }
+
+            // Back to top button
+            const backToTop = document.getElementById('backToTop');
+            
+            if (backToTop) {
+                window.addEventListener('scroll', () => {
+                    if (window.pageYOffset > 300) {
+                        backToTop.classList.remove('opacity-0');
+                        backToTop.style.pointerEvents = 'auto';
+                    } else {
+                        backToTop.classList.add('opacity-0');
+                        backToTop.style.pointerEvents = 'none';
+                    }
+                });
+                
+                backToTop.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            // Navbar scroll effect
+            const navbar = document.getElementById('navbar');
+            let lastScroll = 0;
+            
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                
+                if (currentScroll <= 0) {
+                    navbar.style.transform = 'translateY(0)';
+                    return;
+                }
+                
+                if (currentScroll > lastScroll && currentScroll > 100) {
+                    // Scrolling down
+                    navbar.style.transform = 'translateY(-100%)';
+                } else {
+                    // Scrolling up
+                    navbar.style.transform = 'translateY(0)';
+                }
+                
+                lastScroll = currentScroll;
+                
+                // Add shadow when scrolled
+                if (currentScroll > 10) {
+                    navbar.classList.add('shadow-lg');
+                } else {
+                    navbar.classList.remove('shadow-lg');
+                }
+            });
+
+            // Animated counting for stats
+            function animateCounter(element, target, duration = 2000) {
+                const start = 0;
+                const increment = target / (duration / 16);
+                let current = start;
+                const elementSpan = element;
+                
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        elementSpan.textContent = target + '+';
+                        clearInterval(timer);
+                        elementSpan.classList.add('animate-count');
+                    } else {
+                        elementSpan.textContent = Math.floor(current) + '+';
+                    }
+                }, 16);
+            }
+
+            // Intersection Observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const element = entry.target;
+                        
+                        // Handle different animation types
+                        if (element.classList.contains('animate-slide-up')) {
+                            element.style.animationPlayState = 'running';
+                        } else if (element.classList.contains('stat-item')) {
+                            // Animate counters
+                            const projectsCount = document.getElementById('projectsCount');
+                            const clientsCount = document.getElementById('clientsCount');
+                            const experienceCount = document.getElementById('experienceCount');
+                            
+                            setTimeout(() => {
+                                animateCounter(projectsCount, 50);
+                                animateCounter(clientsCount, 35);
+                                animateCounter(experienceCount, 3);
+                            }, 300);
+                            
+                            observer.unobserve(element);
+                        } else if (element.classList.contains('skill-container')) {
+                            // Animate skill bars
+                            const skillProgress = element.querySelector('.skill-progress');
+                            const width = skillProgress.getAttribute('data-width');
+                            setTimeout(() => {
+                                skillProgress.style.transform = `scaleX(${width / 100})`;
+                            }, 200);
+                        }
+                        
+                        element.style.opacity = '1';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all animated elements
+            document.querySelectorAll('.animate-slide-up, .animate-slide-left, .animate-slide-right, .animate-scale-in, .animate-fade-in-up, .stat-item, .skill-container').forEach(element => {
+                element.style.opacity = '0';
+                observer.observe(element);
+            });
+
+            // Typewriter effect
+            const typewriterText = document.querySelector('.typewriter-text');
+            if (typewriterText) {
+                const text = typewriterText.textContent;
+                typewriterText.textContent = '';
+                typewriterText.style.width = '0';
+                
+                setTimeout(() => {
+                    typewriterText.classList.add('animate-typewriter');
+                    typewriterText.textContent = text;
+                }, 2000);
+            }
+
+            // Load projects
+            function loadProjects() {
+                const projectsGrid = document.getElementById('projectsGrid');
+                
+                if (!projectsGrid) return;
+                
+                // Sample projects data
+                const projects = [
+                    {
+                        title: "E-commerce Platform",
+                        description: "A full-featured online shopping platform with cart, checkout, and payment integration.",
+                        image: "https://via.placeholder.com/400x250/4a6cf7/ffffff?text=E-commerce+Platform",
+                        tags: ["React", "Node.js", "MongoDB", "Stripe"],
+                        liveLink: "#",
+                        githubLink: "#",
+                        featured: true
+                    },
+                    {
+                        title: "Portfolio Website",
+                        description: "A modern, responsive portfolio website with animations and dark mode.",
+                        image: "https://via.placeholder.com/400x250/3a5ce5/ffffff?text=Portfolio+Website",
+                        tags: ["HTML", "CSS", "JavaScript", "Tailwind"],
+                        liveLink: "#",
+                        githubLink: "#",
+                        featured: true
+                    },
+                    {
+                        title: "Task Management App",
+                        description: "Productivity application for managing tasks with drag-and-drop functionality.",
+                        image: "https://via.placeholder.com/400x250/667eea/ffffff?text=Task+Management+App",
+                        tags: ["Vue.js", "Firebase", "CSS3"],
+                        liveLink: "#",
+                        githubLink: "#",
+                        featured: true
+                    },
+                    {
+                        title: "Weather Dashboard",
+                        description: "Real-time weather application with forecast and location-based services.",
+                        image: "https://via.placeholder.com/400x250/764ba2/ffffff?text=Weather+Dashboard",
+                        tags: ["JavaScript", "API", "Chart.js"],
+                        liveLink: "#",
+                        githubLink: "#",
+                        featured: true
+                    },
+                    {
+                        title: "Social Media Dashboard",
+                        description: "Analytics dashboard for tracking social media metrics and engagement.",
+                        image: "https://via.placeholder.com/400x250/4a6cf7/ffffff?text=Social+Media+Dashboard",
+                        tags: ["React", "Chart.js", "API"],
+                        liveLink: "#",
+                        githubLink: "#",
+                        featured: true
+                    },
+                    {
+                        title: "Fitness Tracker",
+                        description: "Mobile application for tracking workouts, nutrition, and fitness goals.",
+                        image: "https://via.placeholder.com/400x250/3a5ce5/ffffff?text=Fitness+Tracker",
+                        tags: ["React Native", "Firebase", "Redux"],
+                        liveLink: "#",
+                        githubLink: "#",
+                        featured: true
+                    }
+                ];
+                
+                let projectsHTML = '';
+                
+                projects.forEach((project, index) => {
+                    projectsHTML += `
+                        <div class="project-card group animate-slide-up opacity-0" style="animation-delay: ${0.6 + (index * 0.1)}s;">
+                            <div class="bg-white dark:bg-dark-700 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 h-full">
+                                <div class="h-56 overflow-hidden relative">
+                                    <img src="${project.image}" alt="${project.title}" 
+                                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-dark-900/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                                    <div class="absolute bottom-4 left-4">
+                                        <span class="px-3 py-1 bg-primary-500 text-white text-sm rounded-full">Featured</span>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-bold text-dark-800 dark:text-white mb-3 group-hover:text-primary-500 transition-colors duration-300">${project.title}</h3>
+                                    <p class="text-gray-600 dark:text-gray-400 mb-4 line-clamp-2">${project.description}</p>
+                                    
+                                    <div class="flex flex-wrap gap-2 mb-6">
+                                        ${project.tags.slice(0, 3).map(tag => `
+                                            <span class="px-3 py-1 bg-gray-100 dark:bg-dark-600 text-gray-700 dark:text-gray-300 text-sm rounded-full">${tag}</span>
+                                        `).join('')}
+                                    </div>
+                                    
+                                    <div class="flex gap-4 pt-4 border-t border-gray-200 dark:border-gray-700">
+                                        <a href="${project.liveLink}" target="_blank" 
+                                           class="flex-1 text-center px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white rounded-lg transition-all duration-300 hover-lift flex items-center justify-center gap-2">
+                                            <i class="fas fa-external-link-alt"></i>
+                                            <span>Live Demo</span>
+                                        </a>
+                                        <a href="${project.githubLink}" target="_blank" 
+                                           class="flex-1 text-center px-4 py-2 bg-gray-200 dark:bg-dark-600 hover:bg-gray-300 dark:hover:bg-dark-500 text-gray-800 dark:text-gray-200 rounded-lg transition-all duration-300 hover-lift flex items-center justify-center gap-2">
+                                            <i class="fab fa-github"></i>
+                                            <span>Code</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+                
+                projectsGrid.innerHTML = projectsHTML;
+                
+                // Observe the newly added project cards
+                document.querySelectorAll('.project-card').forEach(card => {
+                    observer.observe(card);
+                });
+            }
+
+            // Load projects
+            loadProjects();
+
+            // Contact form handling
+            const contactForm = document.getElementById('contactForm');
+            const formMessage = document.getElementById('formMessage');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    
+                    // Show loading
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Sending...';
+                    submitBtn.disabled = true;
+                    
+                    setTimeout(() => {
+                        // Show success message with animation
+                        formMessage.className = 'bg-gradient-to-r from-green-500/20 to-emerald-500/20 border border-green-500/30 text-green-600 dark:text-green-400 p-4 rounded-xl animate-pulse';
+                        formMessage.textContent = '🎉 Thank you! Your message has been sent successfully. I\'ll get back to you within 24 hours.';
+                        formMessage.classList.remove('hidden');
+                        
+                        // Reset form
+                        contactForm.reset();
+                        
+                        // Reset button
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                        
+                        // Hide message after 5 seconds
+                        setTimeout(() => {
+                            formMessage.classList.add('hidden');
+                        }, 5000);
+                    }, 2000);
+                });
+            }
+
+            // Newsletter form handling
+            const newsletterForm = document.getElementById('newsletterForm');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const emailInput = this.querySelector('input[type="email"]');
+                    
+                    // Show loading
+                    const submitBtn = this.querySelector('button');
+                    const originalIcon = submitBtn.innerHTML;
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+                    
+                    setTimeout(() => {
+                        // Show success notification
+                        const notification = document.createElement('div');
+                        notification.className = 'fixed top-4 right-4 bg-gradient-to-r from-primary-500 to-primary-600 text-white px-6 py-3 rounded-xl shadow-2xl animate-slide-left z-50';
+                        notification.innerHTML = `
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle mr-3 text-xl"></i>
+                                <div>
+                                    <div class="font-bold">Subscribed!</div>
+                                    <div class="text-sm opacity-90">Thank you for joining my newsletter</div>
+                                </div>
+                            </div>
+                        `;
+                        document.body.appendChild(notification);
+                        
+                        // Remove notification after 3 seconds
+                        setTimeout(() => {
+                            notification.style.opacity = '0';
+                            notification.style.transform = 'translateX(100%)';
+                            setTimeout(() => notification.remove(), 300);
+                        }, 3000);
+                        
+                        // Reset form
+                        emailInput.value = '';
+                        submitBtn.innerHTML = originalIcon;
+                    }, 1000);
+                });
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    
+                    if (href === '#') return;
+                    
+                    e.preventDefault();
+                    const targetId = href.substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if (targetElement) {
+                        const navbarHeight = document.querySelector('nav').offsetHeight;
+                        const targetPosition = targetElement.offsetTop - navbarHeight;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Ripple effect for buttons
+            function createRipple(event) {
+                const button = event.currentTarget;
+                const circle = document.createElement('span');
+                const diameter = Math.max(button.clientWidth, button.clientHeight);
+                const radius = diameter / 2;
+                
+                circle.style.width = circle.style.height = diameter + 'px';
+                circle.style.left = event.clientX - button.getBoundingClientRect().left - radius + 'px';
+                circle.style.top = event.clientY - button.getBoundingClientRect().top - radius + 'px';
+                circle.classList.add('ripple-effect');
+                circle.style.background = 'radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%)';
+                circle.style.position = 'absolute';
+                circle.style.borderRadius = '50%';
+                circle.style.transform = 'scale(0)';
+                circle.style.animation = 'ripple 0.6s linear';
+                
+                const ripple = button.getElementsByClassName('ripple-effect')[0];
+                if (ripple) {
+                    ripple.remove();
+                }
+                
+                button.appendChild(circle);
+            }
+            
+            // Add ripple effect to all buttons
+            document.querySelectorAll('.ripple').forEach(button => {
+                button.addEventListener('click', createRipple);
+            });
+
+            // Initialize skill bars on page load
+            function initSkillBars() {
+                document.querySelectorAll('.skill-progress').forEach(progress => {
+                    progress.style.transform = 'scaleX(0)';
+                });
+            }
+            initSkillBars();
+
+            // Function to trigger animations after preloader
+            function triggerAnimations() {
+                // Trigger all elements with animation classes
+                document.querySelectorAll('[class*="animate-"]').forEach(element => {
+                    element.style.animationPlayState = 'running';
+                });
+            }
+        });
+
+        // Handle page visibility changes
+        document.addEventListener('visibilitychange', function() {
+            if (!document.hidden) {
+                // Page is visible again, restart animations
+                document.querySelectorAll('[class*="animate-"]').forEach(element => {
+                    element.style.animationPlayState = 'running';
+                });
+            }
+        });
+
+        // Handle window resize
+        let resizeTimer;
+        window.addEventListener('resize', function() {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(function() {
+                // Reinitialize particles on resize
+                if (typeof particlesJS !== 'undefined' && window.pJSDom && window.pJSDom.length > 0) {
+                    window.pJSDom[0].pJS.fn.vendors.destroypJS();
+                    particlesJS('particles-js', window.pJSDom[0].pJS);
+                }
+            }, 250);
+        });
+    </script>
+</body>
+</html>
